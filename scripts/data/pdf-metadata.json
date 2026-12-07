@@ -917,10 +917,6 @@
   },
   "https://www.cbmerj.rj.gov.br/wp-content/uploads/2026/05/ICG_7-1.pdf": {
     "pages": 7,
-    "publication": {
-      "bulletin": "060",
-      "date": "2026-04-06"
-    },
     "ocr": true,
     "textless": false
   },
@@ -7216,6 +7212,14 @@
     "pages": null,
     "textless": false
   },
+  "https://alerjln1.alerj.rj.gov.br/contlei.nsf/f25edae7e64db53b032564fe005262ef/6c145aebbdaf9fda03258eb2003d31cf?OpenDocument": {
+    "pages": null,
+    "textless": false
+  },
+  "https://alerjln1.alerj.rj.gov.br/contlei.nsf/f25edae7e64db53b032564fe005262ef/370b2be45244c4cd03258ec000404f06?OpenDocument": {
+    "pages": null,
+    "textless": false
+  },
   "https://alerjln1.alerj.rj.gov.br/contlei.nsf/f25edae7e64db53b032564fe005262ef/e35864aa4ab71c2e03258d95005ef98d?OpenDocument": {
     "pages": null,
     "textless": false
@@ -7249,6 +7253,10 @@
     "textless": false
   },
   "https://alerjln1.alerj.rj.gov.br/contlei.nsf/f25edae7e64db53b032564fe005262ef/7cd4f7f2486c45f003258e6e004ce539?OpenDocument": {
+    "pages": null,
+    "textless": false
+  },
+  "https://alerjln1.alerj.rj.gov.br/contlei.nsf/f25edae7e64db53b032564fe005262ef/a5a40e7fe405f78203258ec0006627c1?OpenDocument": {
     "pages": null,
     "textless": false
   },
@@ -7293,6 +7301,14 @@
     "textless": false
   },
   "https://alerjln1.alerj.rj.gov.br/contlei.nsf/f25edae7e64db53b032564fe005262ef/c3726460c0cff61203258e3d0044e22a?OpenDocument": {
+    "pages": null,
+    "textless": false
+  },
+  "https://alerjln1.alerj.rj.gov.br/contlei.nsf/f25edae7e64db53b032564fe005262ef/8990e7277165f90803258eb2003f6a04?OpenDocument": {
+    "pages": null,
+    "textless": false
+  },
+  "https://alerjln1.alerj.rj.gov.br/contlei.nsf/f25edae7e64db53b032564fe005262ef/8aabcda50d939de803258ebf0047c825?OpenDocument": {
     "pages": null,
     "textless": false
   }
